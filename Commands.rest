@@ -2,8 +2,6 @@
 Available Commands for OneBot at irc.what-network.net
 =====================================================
 
-.. contents::
-
 onebot.plugins.lastfm
 =====================
 
