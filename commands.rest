@@ -115,6 +115,7 @@ nick
 
 
 Nick - Change nickname of the bot
+
     ``.nick <nick>``
 
 *Require admin permission.*
@@ -124,6 +125,7 @@ part
 
 
 Part - Command the bot to leave a channel
+
     ``.part [<channel>]``
 
 *Require operator permission.*
@@ -131,8 +133,8 @@ Part - Command the bot to leave a channel
 quit
 ----
 
-
 Quit - Shutdown the bot
+
     ``.quit [<reason>]``
 
 *Require admin permission.*
