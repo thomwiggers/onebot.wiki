@@ -4,6 +4,48 @@ Available Commands for OneBot at irc.what-network.net
 
 .. contents::
 
+onebot.plugins.lastfm
+=====================
+
+compare
+-------
+
+Gets the tasteometer for the user and the target
+
+    ``.compare <other_user>``
+
+
+ignoreme
+--------
+
+Sets that the user wants to be excluded from .compare
+
+    ``.ignoreme``
+
+
+np
+--
+
+Show currently playing track
+
+    ``.np [<user>]``
+
+
+setuser
+-------
+
+Sets the lastfm username of the user
+
+    ``.setuser <lastfmnick>``
+
+
+unignoreme
+----------
+
+Sets that the user wants to be included again in .compare
+
+    ``.unignoreme``
+
 irc3.plugins.command
 ====================
 
@@ -113,47 +155,3 @@ Quit the IRC bot with an error code to signal restart
     ``.restart [<reason>...]``
 
 *Require admin permission.*
-
-onebot.plugins.lastfm
-=====================
-
-compare
--------
-
-Gets the tasteometer for the user and the target
-
-    ``.compare <other_user>``
-
-
-ignoreme
---------
-
-Sets that the user wants to be excluded from .compare
-
-    ``.ignoreme``
-
-
-np
---
-
-Show currently playing track
-
-    ``.np [<user>]``
-
-
-setuser
--------
-
-Sets the lastfm username of the user
-
-    ``.setuser <lastfmnick>``
-
-
-unignoreme
-----------
-
-Sets that the user wants to be included again in .compare
-
-    ``.unignoreme``
-
-
