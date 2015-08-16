@@ -85,15 +85,14 @@ onebot.plugins.botui
 join
 ----
 
-
 Join - Command the bot to join a channel.
+
     ``.join <channel> [<password>]``
 
 *Require operator permission.*
 
 mode
 ----
-
 
 Mode - Set user mode for the bot.
 
