@@ -46,6 +46,7 @@ Sets that the user wants to be included again in .compare
 
     ``.unignoreme``
 
+
 irc3.plugins.command
 ====================
 
