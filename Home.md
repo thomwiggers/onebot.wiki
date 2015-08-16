@@ -1,1 +1,1 @@
-Welcome to the onebot wiki!
+[Available commands](commands)
