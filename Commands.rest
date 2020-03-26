@@ -1,5 +1,5 @@
 =========================================================
-Available Commands for OneBot at irc.what-network.net
+Available Commands for OneBot
 =========================================================
 
 .. contents::
@@ -174,46 +174,4 @@ settraktuser
 Sets the trakttv username of the user
 
     ``.settraktuser <trakttvnick>``
-
-
-onebot.plugins.whatcd
-=====================
-
-wiki
-----
-
-Link to a wiki search or article
-
-    ``.wiki <terms>...``
-
-
-wikialias
----------
-
-Teach the bot to reply a certian wiki url.
-
-    ``.wikialias <terms> <response>...``
-
-terms needs to have no whitespace. For `!wiki', 'a b' == 'ab'.
-response may contain spaces and text.
-
-*Require wiki permission.*
-
-wikidelete
-----------
-
-Delete a wiki key
-
-    ``.wikidelete <terms>``
-
-*Require wiki permission.*
-
-wikiinfo
---------
-
-Get information on a wiki alias
-
-    ``.wikiinfo <terms>...``
-
-*Require wiki permission.*
 
